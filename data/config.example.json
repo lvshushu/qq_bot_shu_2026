@@ -1,0 +1,193 @@
+{
+  "_说明": "data/config.json 通用配置模板。复制为 data/config.json 后填入本机真实凭据；真实文件已被 .gitignore 隔离，禁止提交。",
+  "bot_qq": 0,
+  "logging": {
+    "max_lines": 20000,
+    "backup_count": 5,
+    "log_dir": "data/log",
+    "default_level": "ERROR"
+  },
+  "network": {
+    "send_timeout_sec": 15
+  },
+  "runtime": {
+    "max_concurrent_messages": 64
+  },
+  "开放管理": true,
+  "B站简介截断": 60,
+  "网易云cookie": "",
+  "deepseek_api_key": "",
+  "deepseek_model": "deepseek-flash",
+  "draw": {
+    "comfy_api": "http://127.0.0.1:8188",
+    "comfy_output_dir": "",
+    "model": "waiIllustrious_v130.safetensors",
+    "default_model": "waiIllustrious_v130.safetensors",
+    "performance": "Speed",
+    "aspect_ratio": "竖",
+    "default_images": 1,
+    "max_images": 4,
+    "queue_interval_sec": 3,
+    "i2i_denoise": 0.6,
+    "default_quality": "标准",
+    "quality_presets": {
+      "快": 12,
+      "标准": 25,
+      "高": 40,
+      "极高": 60
+    },
+    "reply_prompt_log": true,
+    "reply_prompt_log_max_chars": 1500,
+    "pending_image_timeout_sec": 120,
+    "pending_image_remind_sec": 60,
+    "sticker": {
+      "model": "waiIllustrious_v130.safetensors",
+      "width": 768,
+      "height": 768,
+      "steps": 28,
+      "cfg": 5.5,
+      "sampler": "dpmpp_2m_sde_gpu",
+      "scheduler": "karras",
+      "extra_quality": "",
+      "extra_negative": ""
+    },
+    "model_routes": {
+      "anime": "waiIllustrious_v130.safetensors",
+      "realistic": "juggernautXL_v8Rundiffusion.safetensors",
+      "painting": "juggernautXL_v8Rundiffusion.safetensors",
+      "anime_pencil": "animaPencilXL_v500.safetensors",
+      "pony": "ponyDiffusionV6XL.safetensors",
+      "sd15": "Counterfeit-V2.5_fp16.safetensors"
+    },
+    "model_alias": {
+      "wai": "waiIllustrious_v130.safetensors",
+      "jugg": "juggernautXL_v8Rundiffusion.safetensors",
+      "pony": "ponyDiffusionV6XL.safetensors",
+      "pencil": "animaPencilXL_v500.safetensors",
+      "cf": "Counterfeit-V2.5_fp16.safetensors",
+      "aom": "AbyssOrangeMix2_nsfw_pruned_fp16.safetensors",
+      "anything": "anything-v5"
+    },
+    "diffusers_models": ["anything-v5"],
+    "style_defaults": {
+      "anime": {"steps": 25, "cfg": 5.5, "sampler": "dpmpp_2m", "scheduler": "karras"},
+      "realistic": {"steps": 25, "cfg": 5.0, "sampler": "dpmpp_2m", "scheduler": "karras"},
+      "painting": {"steps": 25, "cfg": 5.0, "sampler": "dpmpp_2m", "scheduler": "karras"},
+      "anime_pencil": {"steps": 25, "cfg": 6.0, "sampler": "dpmpp_2m", "scheduler": "karras"},
+      "pony": {"steps": 25, "cfg": 7.0, "sampler": "dpmpp_2m", "scheduler": "karras"},
+      "sd15": {"steps": 22, "cfg": 7.0, "sampler": "dpmpp_2m", "scheduler": "karras"}
+    },
+    "video": {
+      "model": "Counterfeit-V2.5_fp16.safetensors",
+      "motion_model": "animatediff_lightning_4step_comfyui.safetensors",
+      "width": 512,
+      "height": 512,
+      "frames": 24,
+      "fps": 12,
+      "steps": 4,
+      "cfg": 1.7,
+      "sampler": "euler",
+      "scheduler": "normal",
+      "context_length": 16,
+      "beta_schedule": "autoselect",
+      "i2v_denoise": 0.65
+    }
+  },
+  "gpu": {
+    "vram_budget_mb": 4023,
+    "vram_min_free_mb": 1500,
+    "vram_hard_min_mb": 400,
+    "vram_wait_poll_sec": 15,
+    "queue_max_age_hours": 24,
+    "idle_unload_minutes": 120,
+    "comfy_api": "http://127.0.0.1:8188",
+    "comfy_launcher": "",
+    "sovits_root": "",
+    "rvc_api": "http://127.0.0.1:8000",
+    "rvc_root": "",
+    "rvc_launcher": "",
+    "rvc_start_timeout_sec": 240,
+    "rvc_model_load_timeout_sec": 180,
+    "rvc_vram_min_free_mb": 1800,
+    "rvc_idle_unload_minutes": 0,
+    "comfy_start_timeout_sec": 300,
+    "sovits_start_timeout_sec": 180
+  },
+  "rvc": {
+    "_说明": "私聊语音 RVC 变声转发。目标群必须先发送 启用功能.变声转发；仅 bot_qq 可用。",
+    "default_profile": "南甜人",
+    "max_voice_sec": 60,
+    "max_voice_mb": 10,
+    "queue_max": 8,
+    "pitch_min": -12,
+    "pitch_max": 12,
+    "hint_when_idle": true,
+    "hint_cooldown_sec": 600,
+    "stop_wait_sec": 180,
+    "infer_timeout_sec": 180,
+    "control_timeout_sec": 180,
+    "silk_decoder_root": "",
+    "node_cmd": "node"
+  },
+  "qzone": {
+    "enable": false,
+    "mode": "auto",
+    "api_base": "http://127.0.0.1:3000",
+    "source_groups": [],
+    "receipt_groups": [],
+    "post_times": [
+      "21:30"
+    ],
+    "ugc_right": 64,
+    "target_uins": [],
+    "max_images": 3,
+    "text_pool_size": 40,
+    "image_pool_size": 6,
+    "reasoning_effort": "none",
+    "want": "有趣图片、表情包、风景图、疯狂星期四文案、吐槽文案、抽象语录",
+    "avoid": "日常分享、游戏分享、碎碎念、技术讨论、接话、提问",
+    "image_rule": "附图是候选里的图片，按「好看、不刻意丑化、或配文有意思」挑",
+    "signature": "——该说说由疯鼠机器人整合发布",
+    "allow_direct_post": false,
+    "dry_run": true,
+    "daily_award": {
+      "enable": false,
+      "count": 3,
+      "time": "08:05",
+      "max_attempts": 9,
+      "ip_daily_limit": 3,
+      "debug_accounts": []
+    },
+    "archive": {
+      "image_keep_days": 31
+    },
+    "max_picked_images": 1,
+    "candidate_days": 2
+  },
+  "xiangbao": {
+    "api_base": "https://p.fjgxfw.cn"
+  },
+  "wod": {
+    "_说明": "WoD 战报。auth 二选一：账号密码，或浏览器 Cookie 头；真实值只放 data/config.json。",
+    "enable": false,
+    "base_url": "https://delta.world-of-dungeons.org",
+    "world": "CD",
+    "hero_id": 0,
+    "poll_tolerance_sec": 300,
+    "window_poll_sec": 120,
+    "countdown_lead_sec": 5400,
+    "backoff_sec": [900, 1800, 3600],
+    "archive_keep": 200,
+    "archive_keep_days": 60,
+    "archive_max_mb": 500,
+    "max_new_per_run": 5,
+    "max_image_height": 8000,
+    "max_nodes_per_card": 20,
+    "max_card_mb": 15,
+    "auth": {
+      "username": "",
+      "password": "",
+      "cookie": ""
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "_说明": "RVC 变声音色配置。model 必须是 RVC 项目 assets/weights 下真实存在的 .pth；f0_up_key 为半音，男变女通常从 +12 开始微调。",
+  "南甜人": {
+    "model": "jwb1.pth",
+    "f0_up_key": 12,
+    "f0_method": "rmvpe",
+    "index_file": "",
+    "index_rate": 0.6,
+    "resample_sr": 0,
+    "rms_mix_rate": 0.25,
+    "protect": 0.45,
+    "spk_id": 0
+  },
+  "鱼": {
+    "model": "dol_female_e60_s6660.pth",
+    "f0_up_key": 12,
+    "f0_method": "rmvpe",
+    "index_file": "",
+    "index_rate": 0.6,
+    "resample_sr": 0,
+    "rms_mix_rate": 0.25,
+    "protect": 0.45,
+    "spk_id": 0
+  }
+}

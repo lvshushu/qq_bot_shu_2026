@@ -1,0 +1,8 @@
+{
+  "示例音色": {
+    "weights_path": "SoVITS_weights_v2Pro/your_model.pth",
+    "ref_audio_path": "your_ref.wav",
+    "prompt_text": "参考音频对应的文字",
+    "output_dir": "data/output/ai_wav"
+  }
+}

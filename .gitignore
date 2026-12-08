@@ -1,0 +1,68 @@
+# ============================================================
+# qq_bot_shu_2026 分发仓库忽略规则
+# 原则：源码与脱敏模板入库；运行时数据 / 凭据 / 协议端登录态一律隔离
+# ============================================================
+
+# ---------- data 运行时数据（白名单式隔离）----------
+/data/*
+!/data/config.example.json
+!/data/rvc_config.example.json
+!/data/voice_config.example.json
+!/data/group/
+/data/group/*
+!/data/group/config.example.json
+!/data/group/group_alias.example.json
+
+# ---------- 本机运行时 / 协议端 ----------
+/snowluma/
+/snowluma.incomplete_*/
+/_snowluma_extract_tmp/
+/data/log/
+/data/output/
+/data/audio_cache/
+/data/香包/
+/data/wod/
+/data/qzone/
+/data/dice/
+/data/font/
+/data/测试/
+/data/群聊记录/
+/data/团队海报/
+/data/bilibili_cookie.txt
+/data/config.json
+/data/rvc_config.json
+/data/voice_config.json
+
+# ---------- 备份 / 临时 / 隐私 ----------
+back_up/
+临时测试/
+wuguan/
+阅文_起点小说账号.txt
+.mcp.json
+*.log
+*.tmp
+*.bak*
+*.pre_*
+*.snapshot_*
+
+# ---------- Python / 虚拟环境 / IDE ----------
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.idea/
+.vscode/
+
+# ---------- 媒体与大体积二进制 ----------
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.mp4
+*.otf
+*.ttf
+ffmpeg.exe
+ffprobe.exe

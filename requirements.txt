@@ -1,0 +1,10 @@
+# qq_bot 运行依赖（Python 3.10+；推荐 3.11/3.12）
+requests==2.32.5
+websockets==16.0
+pillow==12.2.0
+beautifulsoup4==4.14.3
+urllib3==2.6.3
+
+# 可选：WoD 战报需要 Playwright；安装后再执行
+#   python -m playwright install chromium
+# playwright==1.64.1

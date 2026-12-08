@@ -1,0 +1,33 @@
+{
+  "_说明": "data/group/config.json 通用配置模板。复制为 data/group/config.json 后按本机群号填写；真实文件含群号白名单与点赞记录，已被 .gitignore 隔离。",
+  "功能": {
+    "七七说": [],
+    "赞我": [],
+    "今日运势": [],
+    "天气": [],
+    "B站解析": [],
+    "网易云点歌": [],
+    "画": [],
+    "梗图": [],
+    "WOD战报": [],
+    "骰娘": [],
+    "变声转发": []
+  },
+  "like_config": {
+    "reply_success": "鼠哥赞你了，记得回赞",
+    "reply_already": "今天已经赞过了",
+    "times": 10,
+    "records": {}
+  },
+  "打卡群": {},
+  "菜单": {
+    "_说明": "鼠哥菜单的覆盖项（都可选）。菜单内容由 services/menu_def.py 生成；sections 已废弃，需要追加分组请用 extra_sections。",
+    "title": "鼠哥指令菜单",
+    "subtitle": "总览 · 细节看对应子菜单",
+    "theme": "dark",
+    "summaries": [
+      "你已被移出群聊",
+      "该群聊已解散"
+    ]
+  }
+}
