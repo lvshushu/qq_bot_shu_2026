@@ -5,10 +5,18 @@ cd /d "%~dp0"
 title QQ Bot
 
 set "PY_CMD="
-where py >nul 2>&1 && set "PY_CMD=py -3"
-if not defined PY_CMD (
-  where python >nul 2>&1 && set "PY_CMD=python"
-)
+where py >nul 2>&1
+if errorlevel 1 goto try_python
+py -3.12 -V >nul 2>&1 && set "PY_CMD=py -3.12"
+if defined PY_CMD goto have_python
+py -3.11 -V >nul 2>&1 && set "PY_CMD=py -3.11"
+if defined PY_CMD goto have_python
+py -3 -V >nul 2>&1 && set "PY_CMD=py -3"
+if defined PY_CMD goto have_python
+
+:try_python
+where python >nul 2>&1 && set "PY_CMD=python"
+:have_python
 if not defined PY_CMD goto no_python
 
 if not exist ".venv\Scripts\python.exe" goto setup
