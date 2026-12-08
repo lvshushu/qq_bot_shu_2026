@@ -66,3 +66,6 @@ __pycache__/
 *.ttf
 ffmpeg.exe
 ffprobe.exe
+
+# ---------- 运行时探针 ----------
+core/probe.txt
